@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-04T06:57:57.316002+09:00",
+  "calendar_url": "https://www.jra.go.jp/JRADB/",
+  "target_ymd": "20261205",
+  "official_race_links": [
+    "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0106202605011120261205%2F80",
+    "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0109202605011120261205%2F5E"
+  ],
+  "races": [
+    {
+      "race_key": "20261205_06_11",
+      "venue": "中山",
+      "venue_code": "06",
+      "meet": "中山",
+      "meet_day": 1,
+      "no": 11,
+      "date": "2026-12-05",
+      "time": "15:45",
+      "name": "第60回スポーツニッポン賞ステイヤーズステークス",
+      "distance": 3600,
+      "surface": "芝",
+      "course": "右 内2周",
+      "going": "",
+      "url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0106202605011120261205%2F80",
+      "token": "pw01dde0106202605011120261205/80",
+      "horses": [
+        {
+          "number": 1,
+          "frame": 1,
+          "name": "ローシャムパーク",
+          "odds": null,
+          "popularity": null,
+          "body_weight": null,
+          "body_weight_diff": null,
+          "sex_age": "牡7/鹿",
+          "carried_weight": 57.0,
+          "jockey": "C.ルメール"
+        }
+      ]
+    },
+    {
+      "race_key": "20261205_09_11",
+      "venue": "阪神",
+      "venue_code": "09",
+      "meet": "阪神",
+      "meet_day": 1,
+      "no": 11,
+      "date": "2026-12-05",
+      "time": "15:30",
+      "name": "第79回鳴尾記念",
+      "distance": 1800,
+      "surface": "芝",
+      "course": "右 外",
+      "going": "",
+      "url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0109202605011120261205%2F5E",
+      "token": "pw01dde0109202605011120261205/5E",
+      "horses": [
+        {
+          "number": 1,
+          "frame": 1,
+          "name": "ロードデルレイ",
+          "odds": null,
+          "popularity": null,
+          "body_weight": null,
+          "body_weight_diff": null,
+          "sex_age": "牡6/鹿",
+          "carried_weight": 58.0,
+          "jockey": "T.マーカンド"
+        }
+      ]
+    }
+  ],
+  "venue_counts": {
+    "中山": 1,
+    "阪神": 1
+  },
+  "source": "JRA公式 accessD",
+  "parser_version": "15.13.10",
+  "race_key_rule": "YYYYMMDD_venue_code_race_no"
+}
